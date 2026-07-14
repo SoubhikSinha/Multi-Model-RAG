@@ -7,8 +7,3 @@ A unified embedding layer is constructed using [OpenAI CLIP](https://github.com/
 At query time, user prompts are embedded into the same CLIP representation space and matched against stored document chunks through semantic search. Retrieved text passages and associated document images are dynamically assembled into structured multimodal prompts and forwarded to `gpt-4.1` through [LangChain OpenAI](https://python.langchain.com/docs/integrations/chat/openai/) abstractions, enabling generation grounded simultaneously in extracted document text and visual context. The retrieval pipeline supports contextual reasoning directly over diagrams, figures, and document layouts rather than relying exclusively on OCR-derived text.
 
 The implementation demonstrates a practical foundation for multimodal document intelligence workflows including visual question answering, document understanding, image-aware retrieval, and contextual knowledge extraction from complex PDFs. Development and experimentation are designed to run interactively through Jupyter notebooks with reproducible dependency management and modular retrieval stages that can be extended into production-grade multimodal agent architectures.
-<br>
-<br>
-
-## **References**
-[Krish Naik](https://github.com/krishnaik06)
